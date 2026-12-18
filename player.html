@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player v/s player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="index">
+        <h1>TIC TAC TOE GAME</h1>
+    <h3>Player-1 :'X' v/s Player-2 : 'O'</h3>
+    <div></div>
+    <div class="container">
+        <div id="msg">Player X, you start!</div>
+        <div class="game">
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+            <div class="box" onclick="moves(this)"></div>
+        </div>
+        <div id="again">Would you like to play again?</div>
+        <button  id="restart" onclick="restart()">Play Again</button>
+    </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
