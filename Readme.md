@@ -4,7 +4,7 @@ A simple and interactive Tic-Tac-Toe game built using **HTML, CSS, and JavaScrip
 
 ## 🚀 Features
 
-The game provides two playing modes:
+The game provides two playing modes in both laptop as well as mobile:
 
 ### 1. Player vs Player
 
@@ -72,7 +72,7 @@ While developing this project, I practiced:
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone 'https://github.com/pavan-sharma-2927/tic-tac-toe'
    ```
 
 2. Open the project folder.
